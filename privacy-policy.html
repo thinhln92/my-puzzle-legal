@@ -89,7 +89,7 @@
         </ul>
 
         <h2>5. Gửi yêu cầu &amp; Góp ý trong ứng dụng (Supabase)</h2>
-        <p>Khi bạn chủ động sử dụng mục <strong>"Gửi yêu cầu / Góp ý"</strong> trong Tab Cửa hàng để báo lỗi, góp ý tính năng hoặc đề xuất tranh mới, chúng tôi lưu trữ các thông tin sau trên máy chủ <strong>Supabase</strong> (được bảo vệ bởi cơ chế phân quyền theo dòng — chỉ quản trị viên mới có quyền đọc):</p>
+        <p>Khi bạn chủ động sử dụng mục <strong>"Gửi yêu cầu / Góp ý"</strong> trong Tab Cửa hàng để báo lỗi, góp ý tính năng hoặc đề xuất tranh mới, chúng tôi lưu trữ các thông tin sau trên máy chủ <strong>Supabase</strong> (bảng <code>app_feedback</code>, được bảo vệ bởi cơ chế phân quyền theo dòng — chỉ quản trị viên mới có quyền đọc):</p>
         <ul>
           <li>Nhóm nội dung bạn chọn (<code>feature</code>, <code>artwork</code>, <code>bug</code>, <code>other</code>) và nội dung góp ý bạn nhập.</li>
           <li>Địa chỉ email liên hệ <strong>tùy chọn</strong> (chỉ lưu nếu bạn tự nguyện điền để nhận phản hồi).</li>
@@ -166,7 +166,7 @@
         </ul>
 
         <h2>5. In-App Requests &amp; Feedback (Supabase)</h2>
-        <p>When you voluntarily submit a message via <strong>"Send Request / Feedback"</strong> in the Shop tab to report a bug, request a feature, or suggest new artwork, we store the submission securely on <strong>Supabase</strong> (protected with strict insert-only Row Level Security so only administrators can review entries):</p>
+        <p>When you voluntarily submit a message via <strong>"Send Request / Feedback"</strong> in the Shop tab to report a bug, request a feature, or suggest new artwork, we store the submission securely on <strong>Supabase</strong> (table <code>app_feedback</code>, protected with strict insert-only Row Level Security so only administrators can review entries):</p>
         <ul>
           <li>Selected feedback category (<code>feature</code>, <code>artwork</code>, <code>bug</code>, <code>other</code>) and your written message.</li>
           <li>An <strong>optional</strong> contact email address (stored only if you voluntarily enter it to receive a reply).</li>
